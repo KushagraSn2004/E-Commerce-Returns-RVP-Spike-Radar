@@ -1,0 +1,431 @@
+product_category,return_reason,abuse_type,cases,refund_lost,avg_days_to_return
+Clothing,Item Not Received,Fraudulent Return,415,176308.93,3.1204819277108435
+Electronics,Item Not Received,Fraudulent Return,305,136071.46,2.9245901639344263
+Shoes,Item Not Received,Fraudulent Return,272,114306.88,2.922794117647059
+Home & Kitchen,Item Not Received,Fraudulent Return,210,92729.44,3.057142857142857
+Sports,Item Not Received,Fraudulent Return,187,82352.62,3.016042780748663
+Beauty,Item Not Received,Fraudulent Return,185,80452.48,3.097297297297297
+Clothing,Changed Mind,Wardrobing,299,79434.81,40.01003344481605
+Clothing,Not As Described,Fraudulent Return,138,59791.7,2.898550724637681
+Books,Item Not Received,Fraudulent Return,133,58051.85,3.2406015037593985
+Clothing,Arrived Late,Fraudulent Return,124,55419.31,2.943548387096774
+Clothing,Too Large,Wardrobing,213,55305.48,40.140845070422536
+Clothing,Wrong Item Sent,Fraudulent Return,130,55159.01,2.853846153846154
+Clothing,Not As Described,Wardrobing,206,52994.43,40.14563106796116
+Clothing,Too Small,Wardrobing,206,51313.56,39.13592233009709
+Shoes,Changed Mind,Wardrobing,176,46689.67,40.42045454545455
+Toys,Item Not Received,Fraudulent Return,103,45500.59,3.116504854368932
+Grocery,Item Not Received,Fraudulent Return,98,41664.96,3.0918367346938775
+Electronics,Arrived Late,Fraudulent Return,93,41198.71,2.7311827956989245
+Jewelry,Item Not Received,Fraudulent Return,92,40180.18,3.391304347826087
+Electronics,Wrong Item Sent,Fraudulent Return,90,39512.27,3.033333333333333
+Clothing,Quality Issue,Fraudulent Return,83,38940.41,3.1927710843373496
+Shoes,Not As Described,Wardrobing,147,38836.0,39.68707482993197
+Electronics,Not As Described,Fraudulent Return,93,37848.7,2.6881720430107525
+Shoes,Too Small,Wardrobing,136,36464.28,40.375
+Clothing,Found Better Price,Wardrobing,136,36040.71,39.86764705882353
+Beauty,Changed Mind,Wardrobing,137,34312.4,40.518248175182485
+Shoes,Not As Described,Fraudulent Return,73,33744.16,2.8219178082191783
+Shoes,Too Large,Wardrobing,137,32743.95,39.72992700729927
+Furniture,Item Not Received,Fraudulent Return,73,32001.0,3.0821917808219177
+Clothing,Changed Mind,Policy Abuser,309,31928.55,15.504854368932039
+Tools,Item Not Received,Fraudulent Return,72,31635.6,2.875
+Beauty,Not As Described,Wardrobing,118,29598.66,38.940677966101696
+Home & Kitchen,Not As Described,Fraudulent Return,65,29416.78,3.0615384615384613
+Beauty,Too Small,Wardrobing,110,29344.87,39.872727272727275
+Beauty,Not As Described,Fraudulent Return,62,28183.4,3.129032258064516
+Beauty,Too Large,Wardrobing,107,27684.57,40.83177570093458
+Electronics,Quality Issue,Fraudulent Return,59,26826.739999999998,3.1016949152542375
+Shoes,Found Better Price,Wardrobing,110,26775.16,39.972727272727276
+Shoes,Wrong Item Sent,Fraudulent Return,57,26365.17,2.736842105263158
+Home & Kitchen,Wrong Item Sent,Fraudulent Return,61,26257.6,3.0163934426229506
+Clothing,Accidental Order,Fraudulent Return,57,26186.35,3.0
+Home & Kitchen,Arrived Late,Fraudulent Return,61,25992.46,2.8852459016393444
+Shoes,Quality Issue,Fraudulent Return,58,25537.4,2.8448275862068964
+Clothing,Found Better Price,Fraudulent Return,59,25065.38,3.0338983050847457
+Shoes,Arrived Late,Fraudulent Return,61,24465.4,2.901639344262295
+Sports,Arrived Late,Fraudulent Return,53,23645.43,3.490566037735849
+Clothing,Changed Mind,Fraudulent Return,57,23470.03,3.0701754385964914
+Electronics,Changed Mind,Policy Abuser,212,23100.05,15.226415094339623
+Sports,Not As Described,Fraudulent Return,54,23088.0,3.037037037037037
+Clothing,Found Better Price,Policy Abuser,213,22954.84,15.061032863849766
+Electronics,Found Better Price,Fraudulent Return,48,21510.61,2.8333333333333335
+Home & Kitchen,Quality Issue,Fraudulent Return,49,20975.17,2.795918367346939
+Sports,Quality Issue,Fraudulent Return,46,20850.96,2.717391304347826
+Beauty,Wrong Item Sent,Fraudulent Return,45,20189.62,3.088888888888889
+Sports,Wrong Item Sent,Fraudulent Return,48,19909.08,3.3333333333333335
+Clothing,Too Small,Fraudulent Return,42,19814.5,2.738095238095238
+Electronics,Accidental Order,Fraudulent Return,46,19517.05,3.0217391304347827
+Clothing,Accidental Order,Wardrobing,74,19482.54,40.33783783783784
+Beauty,Arrived Late,Fraudulent Return,44,19383.28,3.0454545454545454
+Shoes,Defective/Broken,Fraudulent Return,41,19052.62,2.7560975609756095
+Jewelry,Changed Mind,Wardrobing,70,18993.77,40.785714285714285
+Sports,Too Large,Wardrobing,72,18946.920000000002,39.263888888888886
+Electronics,Defective/Broken,Fraudulent Return,41,18904.71,3.317073170731707
+Books,Arrived Late,Fraudulent Return,39,18755.77,3.0256410256410255
+Clothing,Defective/Broken,Fraudulent Return,51,18130.25,2.9215686274509802
+Electronics,Changed Mind,Fraudulent Return,45,18059.93,3.1555555555555554
+Clothing,Too Large,Fraudulent Return,41,17532.92,2.4878048780487805
+Shoes,Changed Mind,Policy Abuser,159,17317.2,15.30188679245283
+Clothing,Arrived Late,Wardrobing,66,17127.32,39.40909090909091
+Sports,Too Small,Wardrobing,63,16995.88,40.285714285714285
+Electronics,Found Better Price,Policy Abuser,163,16776.86,14.429447852760736
+Home & Kitchen,Changed Mind,Policy Abuser,150,16707.49,14.193333333333333
+Clothing,Quality Issue,Wardrobing,60,16632.39,38.9
+Beauty,Quality Issue,Fraudulent Return,37,16422.7,3.1621621621621623
+Home & Kitchen,Changed Mind,Wardrobing,56,16204.25,40.714285714285715
+Clothing,Not As Described,Policy Abuser,146,16186.06,16.054794520547944
+Jewelry,Not As Described,Wardrobing,56,16066.7,40.714285714285715
+Sports,Changed Mind,Wardrobing,65,15967.83,40.30769230769231
+Clothing,Too Small,Policy Abuser,142,15529.5,14.626760563380282
+Beauty,Found Better Price,Wardrobing,60,15507.32,39.516666666666666
+Home & Kitchen,Accidental Order,Fraudulent Return,34,15339.49,2.7941176470588234
+Home & Kitchen,Changed Mind,Fraudulent Return,33,14562.95,2.696969696969697
+Toys,Wrong Item Sent,Fraudulent Return,35,14448.85,2.942857142857143
+Shoes,Found Better Price,Fraudulent Return,32,14396.52,2.78125
+Clothing,Gift Duplicate,Fraudulent Return,35,14300.23,3.2285714285714286
+Jewelry,Too Large,Wardrobing,55,14197.03,38.78181818181818
+Books,Not As Described,Fraudulent Return,33,14021.62,3.212121212121212
+Books,Wrong Item Sent,Fraudulent Return,31,13900.8,3.4516129032258065
+Sports,Defective/Broken,Fraudulent Return,31,13714.07,3.161290322580645
+Shoes,Accidental Order,Fraudulent Return,36,13708.71,3.0833333333333335
+Shoes,Found Better Price,Policy Abuser,124,13688.49,15.53225806451613
+Home & Kitchen,Found Better Price,Fraudulent Return,27,13622.46,2.925925925925926
+Clothing,Too Large,Policy Abuser,129,13415.38,14.643410852713178
+Clothing,Wrong Item Sent,Wardrobing,45,13329.11,40.0
+Clothing,Gift Duplicate,Wardrobing,57,13323.95,41.45614035087719
+Home & Kitchen,Defective/Broken,Fraudulent Return,30,13253.27,3.3
+Toys,Not As Described,Fraudulent Return,26,13118.75,3.1538461538461537
+Sports,Not As Described,Wardrobing,54,12828.41,40.01851851851852
+Shoes,Gift Duplicate,Wardrobing,47,12729.8,39.0
+Jewelry,Arrived Late,Fraudulent Return,25,12726.24,2.88
+Toys,Changed Mind,Fraudulent Return,28,12626.82,3.0
+Sports,Changed Mind,Policy Abuser,121,12388.02,15.396694214876034
+Shoes,Too Large,Fraudulent Return,30,12181.66,2.466666666666667
+Beauty,Changed Mind,Policy Abuser,118,12124.65,16.75423728813559
+Tools,Not As Described,Fraudulent Return,31,12073.23,3.0
+Jewelry,Not As Described,Fraudulent Return,28,11998.16,2.6785714285714284
+Electronics,Too Large,Fraudulent Return,26,11949.02,3.4615384615384617
+Electronics,Too Small,Wardrobing,44,11916.0,38.09090909090909
+Books,Found Better Price,Fraudulent Return,24,11843.32,2.5416666666666665
+Electronics,Too Small,Fraudulent Return,30,11824.44,3.033333333333333
+Electronics,Too Small,Policy Abuser,118,11787.18,16.728813559322035
+Tools,Wrong Item Sent,Fraudulent Return,26,11768.58,3.0384615384615383
+Beauty,Accidental Order,Fraudulent Return,24,11763.67,3.3333333333333335
+Sports,Accidental Order,Fraudulent Return,25,11737.81,3.16
+Home & Kitchen,Found Better Price,Policy Abuser,110,11529.01,16.21818181818182
+Electronics,Too Large,Wardrobing,39,11495.72,41.12820512820513
+Electronics,Too Large,Policy Abuser,110,11451.05,14.827272727272728
+Electronics,Not As Described,Policy Abuser,112,11405.99,14.544642857142858
+Clothing,Item Not Received,Policy Abuser,104,11279.6,16.576923076923077
+Jewelry,Quality Issue,Fraudulent Return,25,11212.23,3.24
+Furniture,Arrived Late,Fraudulent Return,26,11023.3,2.923076923076923
+Shoes,Arrived Late,Wardrobing,42,10997.53,38.976190476190474
+Shoes,Accidental Order,Wardrobing,40,10964.35,39.3
+Sports,Changed Mind,Fraudulent Return,22,10661.19,3.227272727272727
+Furniture,Not As Described,Fraudulent Return,23,10598.54,2.782608695652174
+Beauty,Changed Mind,Fraudulent Return,22,10492.55,3.1363636363636362
+Beauty,Accidental Order,Wardrobing,33,10478.54,39.78787878787879
+Grocery,Wrong Item Sent,Fraudulent Return,24,10455.789999999999,3.0416666666666665
+Sports,Found Better Price,Fraudulent Return,25,10368.23,3.32
+Shoes,Too Small,Fraudulent Return,23,10286.6,3.0
+Home & Kitchen,Too Large,Fraudulent Return,21,10254.33,3.1904761904761907
+Toys,Quality Issue,Fraudulent Return,24,10229.18,3.2083333333333335
+Toys,Accidental Order,Fraudulent Return,26,10208.25,3.269230769230769
+Sports,Found Better Price,Wardrobing,37,10055.82,38.108108108108105
+Shoes,Changed Mind,Fraudulent Return,25,10004.24,2.92
+Grocery,Arrived Late,Fraudulent Return,22,9937.56,3.1363636363636362
+Books,Defective/Broken,Fraudulent Return,20,9872.6,3.05
+Beauty,Quality Issue,Wardrobing,36,9839.96,40.72222222222222
+Electronics,Changed Mind,Wardrobing,35,9715.04,39.6
+Beauty,Arrived Late,Wardrobing,30,9644.78,38.3
+Home & Kitchen,Too Small,Wardrobing,36,9630.88,38.72222222222222
+Beauty,Found Better Price,Fraudulent Return,24,9468.77,2.6666666666666665
+Furniture,Wrong Item Sent,Fraudulent Return,21,9253.54,2.857142857142857
+Clothing,Defective/Broken,Policy Abuser,86,9115.08,16.511627906976745
+Tools,Arrived Late,Fraudulent Return,25,9103.83,2.56
+Jewelry,Too Small,Wardrobing,31,9029.46,41.54838709677419
+Jewelry,Wrong Item Sent,Fraudulent Return,19,9024.76,3.6842105263157894
+Jewelry,Found Better Price,Wardrobing,41,8877.72,40.78048780487805
+Electronics,Gift Duplicate,Fraudulent Return,19,8685.369999999999,3.6315789473684212
+Home & Kitchen,Not As Described,Wardrobing,35,8663.31,39.97142857142857
+Books,Changed Mind,Policy Abuser,93,8587.47,15.397849462365592
+Home & Kitchen,Too Large,Policy Abuser,84,8545.52,16.785714285714285
+Sports,Found Better Price,Policy Abuser,81,8517.4,14.271604938271604
+Grocery,Not As Described,Fraudulent Return,23,8460.76,2.391304347826087
+Shoes,Quality Issue,Wardrobing,32,8460.38,40.09375
+Shoes,Too Large,Policy Abuser,76,8391.23,13.855263157894736
+Toys,Arrived Late,Fraudulent Return,20,8344.47,2.75
+Clothing,Gift Duplicate,Policy Abuser,75,8318.47,15.053333333333333
+Shoes,Not As Described,Policy Abuser,84,8239.92,15.19047619047619
+Beauty,Too Small,Policy Abuser,78,8113.27,16.705128205128204
+Shoes,Too Small,Policy Abuser,80,8080.26,15.1125
+Tools,Quality Issue,Fraudulent Return,18,8036.81,2.5
+Beauty,Gift Duplicate,Wardrobing,31,7992.06,42.87096774193548
+Clothing,Wrong Item Sent,Policy Abuser,76,7958.32,15.157894736842104
+Beauty,Defective/Broken,Fraudulent Return,19,7764.96,3.1052631578947367
+Toys,Changed Mind,Policy Abuser,77,7761.53,15.506493506493506
+Jewelry,Changed Mind,Policy Abuser,71,7597.09,15.098591549295774
+Home & Kitchen,Too Large,Wardrobing,32,7468.400000000001,40.375
+Clothing,Accidental Order,Policy Abuser,73,7464.09,15.917808219178083
+Jewelry,Defective/Broken,Fraudulent Return,16,7440.83,3.0
+Home & Kitchen,Found Better Price,Wardrobing,27,7435.55,42.25925925925926
+Home & Kitchen,Too Small,Policy Abuser,70,7431.48,15.928571428571429
+Toys,Too Large,Fraudulent Return,16,7416.25,3.125
+Home & Kitchen,Not As Described,Policy Abuser,72,7356.26,16.666666666666668
+Electronics,Not As Described,Wardrobing,30,7304.62,41.03333333333333
+Furniture,Found Better Price,Fraudulent Return,16,7257.9400000000005,3.25
+Grocery,Quality Issue,Fraudulent Return,15,7191.54,2.7333333333333334
+Beauty,Too Large,Fraudulent Return,18,7023.179999999999,3.611111111111111
+Grocery,Changed Mind,Policy Abuser,67,6913.77,16.82089552238806
+Shoes,Gift Duplicate,Policy Abuser,62,6822.21,13.580645161290322
+Beauty,Found Better Price,Policy Abuser,68,6790.28,16.514705882352942
+Toys,Too Small,Wardrobing,23,6718.35,39.0
+Toys,Not As Described,Wardrobing,20,6666.6,40.9
+Clothing,Arrived Late,Policy Abuser,59,6642.5,13.067796610169491
+Electronics,Found Better Price,Wardrobing,23,6583.14,39.0
+Tools,Changed Mind,Policy Abuser,60,6581.9,14.2
+Sports,Too Small,Policy Abuser,61,6446.2,16.081967213114755
+Furniture,Changed Mind,Fraudulent Return,15,6343.53,2.7333333333333334
+Books,Found Better Price,Policy Abuser,62,6284.09,15.274193548387096
+Furniture,Quality Issue,Fraudulent Return,16,6270.45,3.375
+Jewelry,Changed Mind,Fraudulent Return,14,6142.93,3.642857142857143
+Toys,Found Better Price,Fraudulent Return,16,6141.3,3.0625
+Electronics,Quality Issue,Policy Abuser,60,6106.35,14.533333333333333
+Clothing,Item Not Received,Wardrobing,22,6074.47,40.45454545454545
+Toys,Changed Mind,Wardrobing,25,6018.1,36.96
+Books,Changed Mind,Fraudulent Return,15,5977.16,3.1333333333333333
+Beauty,Too Small,Fraudulent Return,13,5879.66,2.8461538461538463
+Books,Quality Issue,Fraudulent Return,11,5831.5,2.8181818181818183
+Jewelry,Quality Issue,Wardrobing,19,5807.97,38.578947368421055
+Jewelry,Arrived Late,Wardrobing,23,5796.62,38.869565217391305
+Books,Not As Described,Policy Abuser,51,5721.82,16.372549019607842
+Furniture,Changed Mind,Policy Abuser,54,5717.36,14.277777777777779
+Home & Kitchen,Gift Duplicate,Policy Abuser,55,5635.57,15.6
+Books,Accidental Order,Fraudulent Return,14,5545.91,2.9285714285714284
+Clothing,Defective/Broken,Wardrobing,20,5538.89,37.9
+Clothing,Quality Issue,Policy Abuser,56,5472.38,16.178571428571427
+Toys,Defective/Broken,Fraudulent Return,12,5428.83,3.0
+Sports,Arrived Late,Wardrobing,18,5387.24,37.27777777777778
+Electronics,Wrong Item Sent,Policy Abuser,56,5365.11,14.285714285714286
+Grocery,Changed Mind,Fraudulent Return,12,5321.179999999999,2.9166666666666665
+Electronics,Item Not Received,Policy Abuser,51,5304.09,18.0
+Electronics,Arrived Late,Policy Abuser,44,5286.97,16.522727272727273
+Furniture,Found Better Price,Policy Abuser,46,5262.01,13.934782608695652
+Sports,Too Large,Policy Abuser,52,5249.96,15.884615384615385
+Shoes,Quality Issue,Policy Abuser,45,5201.36,14.11111111111111
+Beauty,Too Large,Policy Abuser,51,5175.12,17.0
+Beauty,Not As Described,Policy Abuser,46,5166.13,18.02173913043478
+Toys,Too Large,Wardrobing,18,5161.15,38.388888888888886
+Sports,Gift Duplicate,Wardrobing,17,5146.24,38.35294117647059
+Tools,Found Better Price,Policy Abuser,47,5110.72,14.382978723404255
+Furniture,Changed Mind,Wardrobing,21,5109.86,41.333333333333336
+Jewelry,Accidental Order,Fraudulent Return,12,5094.8099999999995,3.6666666666666665
+Books,Changed Mind,Wardrobing,17,5090.48,39.35294117647059
+Electronics,Arrived Late,Wardrobing,14,5029.8,37.285714285714285
+Furniture,Too Large,Fraudulent Return,11,4979.42,3.4545454545454546
+Sports,Not As Described,Policy Abuser,46,4917.04,14.804347826086957
+Shoes,Wrong Item Sent,Wardrobing,18,4914.0,40.666666666666664
+Tools,Not As Described,Wardrobing,16,4902.31,41.4375
+Electronics,Accidental Order,Policy Abuser,49,4863.7,14.918367346938776
+Electronics,Gift Duplicate,Policy Abuser,47,4813.53,14.97872340425532
+Tools,Changed Mind,Fraudulent Return,11,4813.32,3.090909090909091
+Grocery,Defective/Broken,Fraudulent Return,12,4765.0,3.25
+Furniture,Accidental Order,Fraudulent Return,11,4756.32,3.6363636363636362
+Home & Kitchen,Gift Duplicate,Fraudulent Return,13,4747.59,3.076923076923077
+Sports,Quality Issue,Wardrobing,18,4720.05,38.94444444444444
+Shoes,Item Not Received,Wardrobing,13,4710.83,40.0
+Tools,Too Small,Wardrobing,13,4702.1900000000005,43.53846153846154
+Furniture,Too Small,Wardrobing,18,4680.63,44.44444444444444
+Shoes,Gift Duplicate,Fraudulent Return,11,4640.43,2.6363636363636362
+Grocery,Found Better Price,Fraudulent Return,14,4621.6,2.7142857142857144
+Grocery,Found Better Price,Policy Abuser,43,4601.18,14.209302325581396
+Books,Too Large,Policy Abuser,44,4558.39,15.909090909090908
+Home & Kitchen,Gift Duplicate,Wardrobing,18,4538.04,41.833333333333336
+Books,Gift Duplicate,Fraudulent Return,8,4488.93,2.5
+Shoes,Wrong Item Sent,Policy Abuser,44,4486.6,16.818181818181817
+Books,Too Small,Policy Abuser,39,4480.4800000000005,14.179487179487179
+Toys,Too Small,Fraudulent Return,11,4453.08,3.1818181818181817
+Shoes,Accidental Order,Policy Abuser,41,4451.74,14.634146341463415
+Furniture,Not As Described,Wardrobing,19,4425.47,42.1578947368421
+Toys,Found Better Price,Policy Abuser,39,4423.12,14.435897435897436
+Home & Kitchen,Accidental Order,Policy Abuser,42,4342.62,16.357142857142858
+Books,Too Small,Fraudulent Return,9,4263.71,3.111111111111111
+Furniture,Too Small,Policy Abuser,36,4223.85,14.027777777777779
+Toys,Too Large,Policy Abuser,40,4180.0,12.85
+Beauty,Arrived Late,Policy Abuser,40,4179.4,16.35
+Furniture,Too Large,Wardrobing,17,4164.95,41.64705882352941
+Grocery,Accidental Order,Fraudulent Return,9,4153.12,2.888888888888889
+Shoes,Defective/Broken,Policy Abuser,40,4150.78,13.9
+Home & Kitchen,Too Small,Fraudulent Return,11,4141.66,2.909090909090909
+Jewelry,Found Better Price,Fraudulent Return,11,4068.74,2.6363636363636362
+Shoes,Arrived Late,Policy Abuser,40,4057.75,15.0
+Tools,Too Large,Wardrobing,16,4006.32,41.1875
+Tools,Changed Mind,Wardrobing,15,3995.12,41.266666666666666
+Home & Kitchen,Item Not Received,Policy Abuser,32,3971.83,14.46875
+Tools,Too Large,Fraudulent Return,10,3945.21,3.9
+Beauty,Gift Duplicate,Fraudulent Return,11,3926.0,2.8181818181818183
+Jewelry,Found Better Price,Policy Abuser,37,3897.89,14.783783783783784
+Tools,Defective/Broken,Fraudulent Return,10,3858.94,3.2
+Tools,Accidental Order,Fraudulent Return,10,3817.86,2.7
+Tools,Too Small,Policy Abuser,36,3808.22,16.694444444444443
+Furniture,Defective/Broken,Fraudulent Return,11,3756.27,3.090909090909091
+Grocery,Too Small,Fraudulent Return,10,3711.51,2.8
+Toys,Found Better Price,Wardrobing,16,3700.1,37.5625
+Sports,Defective/Broken,Policy Abuser,32,3590.52,15.375
+Beauty,Gift Duplicate,Policy Abuser,32,3562.54,13.5
+Sports,Too Large,Fraudulent Return,10,3522.0699999999997,2.6
+Sports,Accidental Order,Wardrobing,14,3506.49,39.285714285714285
+Home & Kitchen,Wrong Item Sent,Policy Abuser,35,3498.17,15.114285714285714
+Electronics,Defective/Broken,Policy Abuser,40,3494.68,14.1
+Jewelry,Accidental Order,Wardrobing,12,3483.61,38.833333333333336
+Sports,Arrived Late,Policy Abuser,27,3431.94,13.62962962962963
+Shoes,Defective/Broken,Wardrobing,11,3390.15,34.45454545454545
+Home & Kitchen,Defective/Broken,Policy Abuser,35,3371.19,14.342857142857143
+Jewelry,Too Large,Policy Abuser,31,3346.79,16.64516129032258
+Toys,Too Small,Policy Abuser,33,3308.87,16.03030303030303
+Books,Quality Issue,Policy Abuser,30,3295.91,15.666666666666666
+Jewelry,Too Small,Fraudulent Return,6,3288.1800000000003,2.6666666666666665
+Home & Kitchen,Arrived Late,Policy Abuser,30,3267.54,17.133333333333333
+Grocery,Too Large,Policy Abuser,32,3262.02,18.0625
+Jewelry,Not As Described,Policy Abuser,29,3142.11,15.931034482758621
+Books,Too Large,Wardrobing,13,3135.4,37.23076923076923
+Tools,Not As Described,Policy Abuser,29,3128.66,14.586206896551724
+Home & Kitchen,Quality Issue,Policy Abuser,29,3127.51,15.0
+Sports,Quality Issue,Policy Abuser,32,3118.65,12.9375
+Tools,Too Small,Fraudulent Return,7,3115.9300000000003,2.7142857142857144
+Shoes,Item Not Received,Policy Abuser,31,3099.47,18.096774193548388
+Beauty,Item Not Received,Policy Abuser,28,3078.5,11.75
+Tools,Arrived Late,Wardrobing,8,3065.94,47.875
+Furniture,Too Small,Fraudulent Return,7,2948.88,2.2857142857142856
+Sports,Wrong Item Sent,Policy Abuser,28,2948.81,16.214285714285715
+Books,Found Better Price,Wardrobing,10,2904.5,40.8
+Books,Too Large,Fraudulent Return,7,2898.61,3.7142857142857144
+Sports,Gift Duplicate,Fraudulent Return,7,2882.79,3.2857142857142856
+Books,Quality Issue,Wardrobing,9,2874.18,35.77777777777778
+Toys,Not As Described,Policy Abuser,30,2873.67,16.066666666666666
+Sports,Item Not Received,Policy Abuser,31,2871.51,16.612903225806452
+Books,Wrong Item Sent,Policy Abuser,28,2814.54,15.071428571428571
+Furniture,Not As Described,Policy Abuser,28,2809.5099999999998,19.107142857142858
+Furniture,Quality Issue,Policy Abuser,24,2801.17,15.75
+Beauty,Quality Issue,Policy Abuser,25,2774.44,15.72
+Jewelry,Gift Duplicate,Wardrobing,11,2770.37,37.90909090909091
+Sports,Accidental Order,Policy Abuser,27,2755.06,16.59259259259259
+Toys,Accidental Order,Policy Abuser,24,2736.62,16.041666666666668
+Electronics,Gift Duplicate,Wardrobing,10,2708.2799999999997,39.4
+Grocery,Too Large,Wardrobing,7,2624.98,37.714285714285715
+Beauty,Accidental Order,Policy Abuser,26,2622.35,18.423076923076923
+Grocery,Too Small,Policy Abuser,27,2596.38,15.25925925925926
+Tools,Found Better Price,Fraudulent Return,7,2596.04,3.0
+Beauty,Wrong Item Sent,Wardrobing,8,2577.94,40.75
+Sports,Gift Duplicate,Policy Abuser,22,2551.77,16.681818181818183
+Books,Not As Described,Wardrobing,9,2548.8599999999997,39.333333333333336
+Furniture,Too Large,Policy Abuser,27,2541.28,17.11111111111111
+Home & Kitchen,Quality Issue,Wardrobing,9,2482.19,34.888888888888886
+Jewelry,Too Large,Fraudulent Return,8,2426.95,3.625
+Toys,Item Not Received,Policy Abuser,26,2411.23,14.884615384615385
+Tools,Defective/Broken,Policy Abuser,21,2401.25,15.904761904761905
+Tools,Too Large,Policy Abuser,27,2380.03,18.555555555555557
+Beauty,Defective/Broken,Policy Abuser,30,2370.05,17.833333333333332
+Electronics,Accidental Order,Wardrobing,7,2341.58,39.57142857142857
+Jewelry,Gift Duplicate,Fraudulent Return,6,2304.37,2.3333333333333335
+Grocery,Not As Described,Policy Abuser,25,2299.23,15.52
+Toys,Accidental Order,Wardrobing,7,2288.46,43.42857142857143
+Books,Too Small,Wardrobing,8,2272.76,45.375
+Books,Defective/Broken,Policy Abuser,21,2257.82,18.476190476190474
+Tools,Found Better Price,Wardrobing,9,2245.45,44.111111111111114
+Grocery,Changed Mind,Wardrobing,9,2181.31,47.111111111111114
+Toys,Wrong Item Sent,Policy Abuser,18,2169.18,17.61111111111111
+Beauty,Defective/Broken,Wardrobing,9,2167.28,38.111111111111114
+Toys,Arrived Late,Policy Abuser,18,2147.95,16.72222222222222
+Furniture,Arrived Late,Policy Abuser,20,2132.26,16.6
+Grocery,Not As Described,Wardrobing,8,2051.67,40.75
+Jewelry,Too Small,Policy Abuser,18,2038.46,16.166666666666668
+Beauty,Wrong Item Sent,Policy Abuser,18,2030.06,12.777777777777779
+Books,Accidental Order,Policy Abuser,23,2019.28,15.91304347826087
+Grocery,Quality Issue,Policy Abuser,18,2001.71,14.722222222222221
+Furniture,Gift Duplicate,Policy Abuser,17,1987.86,16.058823529411764
+Jewelry,Gift Duplicate,Policy Abuser,19,1983.63,16.42105263157895
+Furniture,Found Better Price,Wardrobing,8,1951.9099999999999,35.375
+Furniture,Quality Issue,Wardrobing,7,1946.85,40.42857142857143
+Furniture,Defective/Broken,Policy Abuser,18,1944.58,13.88888888888889
+Electronics,Quality Issue,Wardrobing,9,1908.8,36.77777777777778
+Grocery,Item Not Received,Policy Abuser,16,1866.17,15.625
+Toys,Gift Duplicate,Policy Abuser,20,1849.67,16.85
+Home & Kitchen,Accidental Order,Wardrobing,9,1841.2800000000002,45.666666666666664
+Furniture,Wrong Item Sent,Policy Abuser,17,1827.2,13.882352941176471
+Sports,Defective/Broken,Wardrobing,7,1820.46,38.42857142857143
+Books,Gift Duplicate,Policy Abuser,17,1792.9099999999999,16.11764705882353
+Grocery,Gift Duplicate,Policy Abuser,16,1770.08,17.625
+Books,Item Not Received,Policy Abuser,21,1742.66,16.666666666666668
+Tools,Quality Issue,Policy Abuser,17,1726.32,18.941176470588236
+Grocery,Too Small,Wardrobing,8,1717.85,45.0
+Books,Gift Duplicate,Wardrobing,6,1713.8600000000001,37.833333333333336
+Sports,Too Small,Fraudulent Return,4,1713.1999999999998,2.75
+Jewelry,Defective/Broken,Policy Abuser,16,1697.9,14.9375
+Books,Accidental Order,Wardrobing,6,1667.48,44.666666666666664
+Sports,Wrong Item Sent,Wardrobing,9,1658.53,38.22222222222222
+Toys,Gift Duplicate,Fraudulent Return,4,1575.63,3.5
+Furniture,Item Not Received,Policy Abuser,16,1572.43,19.25
+Jewelry,Defective/Broken,Wardrobing,6,1563.81,39.5
+Electronics,Defective/Broken,Wardrobing,5,1519.81,40.6
+Tools,Gift Duplicate,Wardrobing,5,1515.96,36.6
+Toys,Quality Issue,Policy Abuser,15,1512.65,20.2
+Furniture,Accidental Order,Policy Abuser,15,1489.1,11.666666666666666
+Jewelry,Arrived Late,Policy Abuser,15,1484.09,14.733333333333333
+Grocery,Arrived Late,Policy Abuser,11,1475.05,14.818181818181818
+Tools,Quality Issue,Wardrobing,5,1462.65,39.2
+Beauty,Item Not Received,Wardrobing,6,1451.8600000000001,36.333333333333336
+Tools,Accidental Order,Wardrobing,5,1431.58,43.8
+Grocery,Defective/Broken,Policy Abuser,13,1424.3,16.692307692307693
+Grocery,Accidental Order,Policy Abuser,15,1403.24,16.6
+Home & Kitchen,Arrived Late,Wardrobing,7,1379.83,41.0
+Toys,Arrived Late,Wardrobing,5,1376.18,32.6
+Jewelry,Accidental Order,Policy Abuser,12,1372.43,14.416666666666666
+Toys,Gift Duplicate,Wardrobing,5,1334.6,37.0
+Tools,Wrong Item Sent,Policy Abuser,11,1329.32,16.727272727272727
+Home & Kitchen,Item Not Received,Wardrobing,4,1310.57,39.5
+Home & Kitchen,Defective/Broken,Wardrobing,4,1305.68,40.0
+Toys,Defective/Broken,Policy Abuser,13,1296.24,12.0
+Grocery,Too Large,Fraudulent Return,4,1294.87,2.0
+Books,Arrived Late,Policy Abuser,12,1244.34,17.25
+Grocery,Gift Duplicate,Wardrobing,4,1224.8,31.5
+Grocery,Gift Duplicate,Fraudulent Return,4,1219.95,4.0
+Books,Defective/Broken,Wardrobing,3,1187.31,43.0
+Tools,Arrived Late,Policy Abuser,15,1166.45,14.133333333333333
+Grocery,Found Better Price,Wardrobing,6,1165.92,38.333333333333336
+Grocery,Wrong Item Sent,Policy Abuser,10,1103.19,19.4
+Tools,Item Not Received,Policy Abuser,11,1075.98,10.181818181818182
+Toys,Wrong Item Sent,Wardrobing,4,1071.93,40.0
+Furniture,Gift Duplicate,Fraudulent Return,2,1025.8899999999999,4.0
+Tools,Gift Duplicate,Fraudulent Return,2,1020.56,1.5
+Jewelry,Item Not Received,Wardrobing,5,1010.9000000000001,36.4
+Furniture,Arrived Late,Wardrobing,4,1000.0799999999999,30.25
+Jewelry,Wrong Item Sent,Policy Abuser,10,979.84,18.6
+Tools,Defective/Broken,Wardrobing,3,979.25,41.666666666666664
+Jewelry,Quality Issue,Policy Abuser,11,973.54,21.545454545454547
+Books,Arrived Late,Wardrobing,5,845.63,40.8
+Jewelry,Wrong Item Sent,Wardrobing,4,840.52,39.0
+Grocery,Accidental Order,Wardrobing,3,812.28,33.333333333333336
+Jewelry,Item Not Received,Policy Abuser,8,763.6,17.25
+Toys,Quality Issue,Wardrobing,5,734.8,42.0
+Furniture,Accidental Order,Wardrobing,3,731.62,40.0
+Tools,Accidental Order,Policy Abuser,8,681.83,16.25
+Tools,Wrong Item Sent,Wardrobing,2,634.95,49.5
+Furniture,Item Not Received,Wardrobing,2,615.84,41.5
+Books,Wrong Item Sent,Wardrobing,4,574.37,43.75
+Tools,Gift Duplicate,Policy Abuser,8,542.91,15.75
+Grocery,Arrived Late,Wardrobing,2,529.26,53.0
+Furniture,Gift Duplicate,Wardrobing,2,467.5,43.5
+Electronics,Item Not Received,Wardrobing,2,459.96,27.0
+Toys,Item Not Received,Wardrobing,1,397.39,31.0
+Grocery,Quality Issue,Wardrobing,1,370.97,43.0
+Toys,Defective/Broken,Wardrobing,2,370.24,42.0
+Grocery,Item Not Received,Wardrobing,1,357.29,27.0
+Furniture,Wrong Item Sent,Wardrobing,1,355.56,26.0
+Home & Kitchen,Wrong Item Sent,Wardrobing,1,351.6,38.0
+Tools,Item Not Received,Wardrobing,1,341.88,41.0
+Sports,Item Not Received,Wardrobing,2,299.79999999999995,33.5
+Furniture,Defective/Broken,Wardrobing,1,295.97,41.0
+Grocery,Defective/Broken,Wardrobing,1,211.38,28.0
+Electronics,Wrong Item Sent,Wardrobing,1,95.29,37.0
