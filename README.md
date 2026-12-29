@@ -35,8 +35,13 @@ This project fixes the abuse flag (`abuse_label > 0`), applies a volume-aware `B
 - `rvp_spike_summary.csv` — Daily category-level spike flags and baselines
 - `rvp_rca_by_mo.csv` — Case counts and refund exposure by abuse MO
 - `rvp_rca_reason.csv` — Category × return reason breakdown and return cycles
+- `sql/01_abuse_audit.sql` — Binary flag fix and MO/reason RCA query
+- `sql/02_spike_radar_cte.sql` — Rolling `Baseline + 2σ` spike radar with volume gate
+- `sql/03_leakage_pareto.sql` — Top leakage pockets and cumulative 80/20 share
+- `sql/04_cohort_cycle_check.sql` — Return-lag buckets and repeat-abuse cohorts
 
 ## How to Run
-```bash
-pip install pandas matplotlib
-jupyter notebook rvp_radar.ipynb
+1. Install Python dependencies and run the notebook:
+   ```bash
+   pip install pandas matplotlib jupyter
+   jupyter notebook rvp_radar.ipynb
